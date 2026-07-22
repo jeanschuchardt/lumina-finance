@@ -1,0 +1,66 @@
+server:
+  port: ${SERVER_PORT:7070}
+
+spring:
+  application:
+    name: api-gateway
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: ${KEYCLOAK_ISSUER_URI:http://localhost:18080/realms/lumina-finance}
+  cloud:
+    gateway:
+      routes:
+        - id: financial-structure-service
+          uri: ${FINANCIAL_STRUCTURE_SERVICE_URL:http://localhost:7071}
+          predicates:
+            - Path=/structure/**
+          filters:
+            - StripPrefix=1
+        - id: financial-commitment-service
+          uri: ${FINANCIAL_COMMITMENT_SERVICE_URL:http://localhost:7072}
+          predicates:
+            - Path=/commitments/**
+          filters:
+            - StripPrefix=1
+        - id: financial-projection-service
+          uri: ${FINANCIAL_PROJECTION_SERVICE_URL:http://localhost:7073}
+          predicates:
+            - Path=/projections/**
+          filters:
+            - StripPrefix=1
+        - id: financial-planning-service
+          uri: ${FINANCIAL_PLANNING_SERVICE_URL:http://localhost:7074}
+          predicates:
+            - Path=/planning/**
+          filters:
+            - StripPrefix=1
+        - id: financial-analytics-service
+          uri: ${FINANCIAL_ANALYTICS_SERVICE_URL:http://localhost:7075}
+          predicates:
+            - Path=/analytics/**
+          filters:
+            - StripPrefix=1
+        - id: asset-service
+          uri: ${ASSET_SERVICE_URL:http://localhost:7076}
+          predicates:
+            - Path=/assets/**
+          filters:
+            - StripPrefix=1
+        - id: identity-service
+          uri: ${IDENTITY_SERVICE_URL:http://localhost:7077}
+          predicates:
+            - Path=/identity/**
+          filters:
+            - StripPrefix=1
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,prometheus
+  endpoint:
+    health:
+      probes:
+        enabled: true
