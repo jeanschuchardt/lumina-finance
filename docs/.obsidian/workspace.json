@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Perguntas respondidas/v1.md",
+                "file": "microservicos/financial-structure-service/features/financial-context.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "v1"
+              "title": "financial-context"
             }
           }
         ]
@@ -94,7 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Perguntas respondidas/v1.md",
+                "file": "microservicos/financial-structure-service/features/financial-context.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Links inversos para v1"
+              "title": "Links inversos para financial-context"
             }
           },
           {
@@ -113,12 +113,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Perguntas respondidas/v1.md",
+                "file": "microservicos/financial-structure-service/features/financial-context.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Links de saída para v1"
+              "title": "Links de saída para financial-context"
             }
           },
           {
@@ -156,13 +156,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Perguntas respondidas/v1.md",
+                "file": "microservicos/financial-structure-service/features/financial-context.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Sumário de v1"
+              "title": "Sumário de financial-context"
             }
           }
         ]
@@ -185,9 +185,12 @@
   },
   "active": "aad406df970826c0",
   "lastOpenFiles": [
+    "Perguntas respondidas/v1.md",
+    "microservicos/financial-structure-service/features/financial-context.md",
+    "microservicos/financial-structure-service/features",
+    "microservicos/financial-structure-service",
     "microservicos/financial-structure-service.md",
     "Projeto-ERP-Financeiro-Pessoal-Evolucao.md",
-    "Perguntas respondidas/v1.md",
     "Perguntas respondidas",
     "ambiente/desenvolvimento-local.md"
   ]

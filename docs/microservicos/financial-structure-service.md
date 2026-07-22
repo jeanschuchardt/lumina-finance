@@ -4,6 +4,10 @@
 
 Gerenciar a estrutura financeira usada pelos demais serviços.
 
+## Features refinadas
+
+-   [[microservicos/financial-structure-service/features/financial-context|Gerenciar contexto financeiro]]
+
 Este serviço define as referências estruturais que permitem classificar,
 organizar e validar operações financeiras em outros contextos do sistema.
 
@@ -286,6 +290,11 @@ Value objects candidatos:
     inicial;
 -   qualquer cartão cadastrado pode ser usado como meio de pagamento em
     qualquer contexto financeiro;
+-   dados mínimos do cartão no início:
+    -   nome do cartão;
+    -   banco/instituição;
+    -   pessoa titular/usuária;
+    -   últimos dígitos do cartão, opcional;
 -   cartão pode ter limite;
 -   cartão pode ter dia de fechamento;
 -   cartão pode ter dia de vencimento;
@@ -750,9 +759,6 @@ Campos candidatos para `financial_contexts`:
 
 ## Questões em aberto
 
--   quais dados mínimos de cartão entram antes do primeiro cálculo de
-    fatura?
 -   operações pendentes de classificação serão consultadas por este
     serviço ou pelo serviço dono da operação?
--   quais eventos são necessários nos primeiros incrementos e quais ficam
-    para depois?
+-   quais eventos de domínio serão necessários em cada feature completa?
