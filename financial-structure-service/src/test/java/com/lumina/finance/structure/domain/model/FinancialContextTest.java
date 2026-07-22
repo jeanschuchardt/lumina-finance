@@ -3,7 +3,7 @@ package com.lumina.finance.structure.domain.model;
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
 
-import com.lumina.finance.structure.domain.valueobject.Document;
+import com.lumina.finance.structure.domain.valueobject.FiscalDocument;
 import com.lumina.finance.structure.domain.valueobject.FinancialContextName;
 import com.lumina.finance.structure.domain.valueobject.FinancialContextTypeName;
 import java.time.Clock;
@@ -24,7 +24,7 @@ class FinancialContextTest {
         var id = UUID.randomUUID();
         var name = FinancialContextName.of("Casa");
         var type = activeType("Pessoal");
-        var document = Document.of("123.456.789-00");
+        var document = FiscalDocument.of("123.456.789-00");
 
         var context = FinancialContext.create(id, name, type, document, FIXED_CLOCK);
 
@@ -45,7 +45,7 @@ class FinancialContextTest {
             UUID.randomUUID(),
             FinancialContextName.of("Rezo"),
             activeType("Empreendimento informal"),
-            Document.empty(),
+            FiscalDocument.empty(),
             FIXED_CLOCK
         );
 
@@ -59,7 +59,7 @@ class FinancialContextTest {
             null,
             FinancialContextName.of("Casa"),
             activeType("Pessoal"),
-            Document.empty(),
+            FiscalDocument.empty(),
             FIXED_CLOCK
         ))
             .isInstanceOf(IllegalArgumentException.class)
@@ -72,7 +72,7 @@ class FinancialContextTest {
             UUID.randomUUID(),
             null,
             activeType("Pessoal"),
-            Document.empty(),
+            FiscalDocument.empty(),
             FIXED_CLOCK
         ))
             .isInstanceOf(IllegalArgumentException.class)
@@ -85,7 +85,7 @@ class FinancialContextTest {
             UUID.randomUUID(),
             FinancialContextName.of("Casa"),
             null,
-            Document.empty(),
+            FiscalDocument.empty(),
             FIXED_CLOCK
         ))
             .isInstanceOf(IllegalArgumentException.class)
@@ -101,7 +101,7 @@ class FinancialContextTest {
             UUID.randomUUID(),
             FinancialContextName.of("Casa"),
             type,
-            Document.empty(),
+            FiscalDocument.empty(),
             FIXED_CLOCK
         ))
             .isInstanceOf(IllegalArgumentException.class)
@@ -127,7 +127,7 @@ class FinancialContextTest {
             UUID.randomUUID(),
             FinancialContextName.of("Casa"),
             activeType("Pessoal"),
-            Document.empty(),
+            FiscalDocument.empty(),
             null
         ))
             .isInstanceOf(IllegalArgumentException.class)
@@ -140,7 +140,7 @@ class FinancialContextTest {
             UUID.randomUUID(),
             FinancialContextName.of("Rezo"),
             activeType("Empreendimento informal"),
-            Document.empty(),
+            FiscalDocument.empty(),
             FIXED_CLOCK
         );
         var deactivationClock = Clock.fixed(
@@ -162,7 +162,7 @@ class FinancialContextTest {
             UUID.randomUUID(),
             FinancialContextName.of("Rezo"),
             activeType("Empreendimento informal"),
-            Document.empty(),
+            FiscalDocument.empty(),
             FIXED_CLOCK
         );
         var firstClock = Clock.fixed(Instant.parse("2026-07-23T12:00:00Z"), ZoneOffset.UTC);

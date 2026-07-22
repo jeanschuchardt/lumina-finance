@@ -65,7 +65,7 @@ Valores:
 
 Pode ser enum no código, porque representa estado interno do ciclo de vida.
 
-### Document
+### FiscalDocument
 
 Documento opcional do contexto.
 
@@ -311,7 +311,7 @@ Classes candidatas:
 -   `FinancialContextStatus`;
 -   `FinancialContextName`;
 -   `FinancialContextTypeName`;
--   `Document`;
+-   `FiscalDocument`;
 -   `DomainEvent`.
 
 Eventos de domínio candidatos:

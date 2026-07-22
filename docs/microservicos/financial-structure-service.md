@@ -222,7 +222,7 @@ Value objects candidatos:
 -   `FinancialContextType`;
 -   `FinancialContextStatus`;
 -   `ParticipantName`;
--   `Document`;
+-   `FiscalDocument`;
 -   `BankAccountName`;
 -   `InitialBalance`;
 -   `CardLimit`;

@@ -1,6 +1,6 @@
 package com.lumina.finance.structure.domain.model;
 
-import com.lumina.finance.structure.domain.valueobject.Document;
+import com.lumina.finance.structure.domain.valueobject.FiscalDocument;
 import com.lumina.finance.structure.domain.valueobject.FinancialContextName;
 import java.time.Clock;
 import java.time.Instant;
@@ -11,7 +11,7 @@ public final class FinancialContext {
     private final UUID id;
     private final FinancialContextName name;
     private final FinancialContextType type;
-    private final Document document;
+    private final FiscalDocument document;
     private FinancialContextStatus status;
     private final Instant createdAt;
     private Instant updatedAt;
@@ -21,7 +21,7 @@ public final class FinancialContext {
         UUID id,
         FinancialContextName name,
         FinancialContextType type,
-        Document document,
+        FiscalDocument document,
         FinancialContextStatus status,
         Instant createdAt,
         Instant updatedAt,
@@ -41,7 +41,7 @@ public final class FinancialContext {
         UUID id,
         FinancialContextName name,
         FinancialContextType type,
-        Document document,
+        FiscalDocument document,
         Clock clock
     ) {
         if (id == null) {
@@ -65,7 +65,7 @@ public final class FinancialContext {
             id,
             name,
             type,
-            document == null ? Document.empty() : document,
+            document == null ? FiscalDocument.empty() : document,
             FinancialContextStatus.ACTIVE,
             now,
             now,
@@ -103,7 +103,7 @@ public final class FinancialContext {
         return type;
     }
 
-    public Document document() {
+    public FiscalDocument document() {
         return document;
     }
 

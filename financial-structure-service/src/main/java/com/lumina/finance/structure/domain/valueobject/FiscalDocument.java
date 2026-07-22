@@ -2,22 +2,22 @@ package com.lumina.finance.structure.domain.valueobject;
 
 import java.util.Optional;
 
-public record Document(Optional<String> value) {
+public record FiscalDocument(Optional<String> value) {
 
-    public Document {
-        value = value == null ? Optional.empty() : value.map(Document::normalize);
+    public FiscalDocument {
+        value = value == null ? Optional.empty() : value.map(FiscalDocument::normalize);
     }
 
-    public static Document empty() {
-        return new Document(Optional.empty());
+    public static FiscalDocument empty() {
+        return new FiscalDocument(Optional.empty());
     }
 
-    public static Document of(String value) {
+    public static FiscalDocument of(String value) {
         if (value == null || value.isBlank()) {
             return empty();
         }
 
-        return new Document(Optional.of(value));
+        return new FiscalDocument(Optional.of(value));
     }
 
     public boolean isPresent() {
