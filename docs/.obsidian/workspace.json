@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "microservicos/financial-structure-service/features/financial-context.md",
+                "file": "microservicos/financial-structure-service/clean-architecture-guia-de-estudo.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "financial-context"
+              "title": "clean-architecture-guia-de-estudo"
             }
           }
         ]
@@ -185,8 +185,8 @@
   },
   "active": "aad406df970826c0",
   "lastOpenFiles": [
-    "Perguntas respondidas/v1.md",
     "microservicos/financial-structure-service/features/financial-context.md",
+    "Perguntas respondidas/v1.md",
     "microservicos/financial-structure-service/features",
     "microservicos/financial-structure-service",
     "microservicos/financial-structure-service.md",

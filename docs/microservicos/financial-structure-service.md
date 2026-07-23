@@ -7,6 +7,7 @@ Gerenciar a estrutura financeira usada pelos demais serviços.
 ## Features refinadas
 
 -   [[microservicos/financial-structure-service/features/financial-context|Gerenciar contexto financeiro]]
+-   [[microservicos/financial-structure-service/clean-architecture-guia-de-estudo|Clean Architecture no financial-structure-service]]
 
 Este serviço define as referências estruturais que permitem classificar,
 organizar e validar operações financeiras em outros contextos do sistema.
